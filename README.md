@@ -4,8 +4,7 @@
 <p align="center">
   <a href="mailto:mehakv1524@gmail.com">Email</a> •
   <a href="https://www.linkedin.com/in/mehak-verma-1b1353291" target="_blank">LinkedIn</a> •
-  <a href="https://github.com/Mehak1524" target="_blank">GitHub</a> •
-  <a href="https://www.codechef.com/users/mehakv1524" target="_blank">CodeChef</a>
+  <a href="https://github.com/Mehak1524" target="_blank">GitHub</a> 
 </p>
 
 ---
